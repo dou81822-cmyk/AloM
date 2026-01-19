@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مشروع مدرسي | ADN علم الوراثة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --main:#00ffd5;
+      --secondary:#0abdc6;
+      --dark:#03060a;
+      --gray:#0f1720;
+      --text:#e6f1ff;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+    body{background:var(--dark);color:var(--text);line-height:1.9}
+
+    nav{
+      position:fixed;top:0;right:0;width:100%;
+      background:rgba(0,0,0,.85);
+      backdrop-filter: blur(6px);
+      padding:15px 60px;
+      display:flex;justify-content:space-between;align-items:center;
+      z-index:999
+    }
+    nav h2{color:var(--main);letter-spacing:2px}
+    nav ul{list-style:none;display:flex;gap:30px}
+    nav ul li a{color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+    nav ul li a:hover{color:var(--main)}
+
+    header{
+      height:100vh;
+      background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.95)),url('https://images.unsplash.com/photo-1581091012184-7c54ab1ecb91') center/cover;
+      display:flex;align-items:center;
+      padding:0 80px
+    }
+    header div{max-width:700px}
+    header h1{font-size:70px;color:var(--main)}
+    header p{font-size:22px;margin:25px 0}
+    header a{
+      display:inline-block;
+      padding:16px 40px;
+      background:var(--main);
+      color:#000;
+      font-weight:900;
+      text-decoration:none;
+      border-radius:8px
+    }
+
+    section{padding:120px 80px}
+    .title{font-size:42px;color:var(--main);margin-bottom:30px}
+    .subtitle{color:var(--secondary);margin-bottom:15px;font-weight:700}
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:35px
+    }
+
+    .card{
+      background:linear-gradient(145deg,#0b1320,#020409);
+      padding:35px;
+      border-radius:15px;
+      border:1px solid rgba(0,255,213,.15);
+      transition:.4s
+    }
+    .card:hover{transform:translateY(-12px);box-shadow:0 0 30px rgba(0,255,213,.15)}
+    .card h3{color:var(--main);margin-bottom:15px}
+
+    .dna-bg{
+      background:linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.95)),url('https://images.unsplash.com/photo-1532187863486-abf9dbad1b69') center/cover fixed;
+    }
+
+    .timeline{
+      border-right:3px solid var(--main);
+      padding-right:30px
+    }
+    .timeline div{margin-bottom:30px}
+
+    footer{
+      background:#000;
+      padding:50px;
+      text-align:center
+    }
+    footer span{color:var(--main)}
+
+    @media(max-width:768px){
+      header{padding:40px}
+      header h1{font-size:48px}
+      section{padding:80px 40px}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <h2>ADN PROJECT</h2>
+  <ul>
+    <li><a href="#home">الرئيسية</a></li>
+    <li><a href="#definition">التعريف</a></li>
+    <li><a href="#structure">التركيب</a></li>
+    <li><a href="#importance">الأهمية</a></li>
+    <li><a href="#school">مدرسي</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <div>
+    <h1>ADN</h1>
+    <p>مشروع مدرسي علمي يشرح الحمض النووي بطريقة حديثة، منظمة، ومناسبة للتقديم الأكاديمي.</p>
+    <a href="#definition">استكشف المحتوى</a>
+  </div>
+</header>
+
+<section id="definition">
+  <h2 class="title">تعريف ADN</h2>
+  <p class="subtitle">الحمض النووي الريبوزي منقوص الأكسجين</p>
+  <p>ADN هو الجزيء المسؤول عن تخزين ونقل المعلومات الوراثية. يوجد في نواة الخلية ويتحكم في نمو الكائن الحي ووظائفه.</p>
+</section>
+
+<section id="structure" class="dna-bg">
+  <h2 class="title">التركيب الجزيئي</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>الحلزون المزدوج</h3>
+      <p>يتكون ADN من سلسلتين ملتفتين حول بعضهما تشكلان بنية حلزونية مزدوجة.</p>
+    </div>
+    <div class="card">
+      <h3>القواعد الآزوتية</h3>
+      <p>أدينين (A)، ثايمين (T)، سيتوزين (C)، جوانين (G).</p>
+    </div>
+    <div class="card">
+      <h3>الروابط</h3>
+      <p>ترتبط القواعد بروابط هيدروجينية دقيقة تحافظ على استقرار الجزيء.</p>
+    </div>
+  </div>
+</section>
+
+<section id="importance">
+  <h2 class="title">أهمية ADN</h2>
+  <div class="timeline">
+    <div>
+      <h3>الوراثة</h3>
+      <p>ينقل الصفات الوراثية من الآباء إلى الأبناء.</p>
+    </div>
+    <div>
+      <h3>الطب</h3>
+      <p>يساعد في تشخيص الأمراض الوراثية وتطوير العلاجات.</p>
+    </div>
+    <div>
+      <h3>العلوم الجنائية</h3>
+      <p>يُستخدم في تحديد الهوية وتحليل الأدلة.</p>
+    </div>
+  </div>
+</section>
+
+<section id="school">
+  <h2 class="title">معلومات مدرسية</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>مستوى دراسي</h3>
+      <p>مناسب لمرحلة التعليم المتوسط والثانوي.</p>
+    </div>
+    <div class="card">
+      <h3>هدف المشروع</h3>
+      <p>تبسيط مفهوم ADN بطريقة علمية ومنظمة.</p>
+    </div>
+    <div class="card">
+      <h3>إعداد</h3>
+      <p>مشروع مدرسي رقمي قابل للتقديم والعرض.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>مشروع ADN المدرسي</span> | إعداد الطالب</p>
+</footer>
+
+</body>
+</html>
